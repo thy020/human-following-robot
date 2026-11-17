@@ -1,0 +1,7 @@
+ultralytics
+ncnn
+opencv-python
+gpiozero
+lgpio
+adafruit-circuitpython-servokit
+motoron
